@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Noor Afifa
 
-<!--
-**NoorAfifa/NoorAfifa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Operations Analytics** · Bengaluru, India  
+Turning messy operational records into clear SLA, funnel, and margin decisions.
 
-Here are some ideas to get you started:
+- **Live Portfolio:** https://noorafifa.github.io
+- **Resume:** https://noorafifa.github.io/resume.html
+- **LinkedIn:** https://www.linkedin.com/in/noor-afifa-7289b8249
+- **Email:** noorafifa39@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects *(Simulated Portfolio Datasets)*
+1. **[DORM FURNITURE — Manufacturing, Supply Chain & BI Analytics](https://github.com/NoorAfifa/dorm-furniture-bi-analytics)**  
+   Excel (Power Query) · SQL (MySQL) · Power BI · Python (Pandas)
+2. **[Healthcare Claims — SLA Breach Risk & Grievance Analytics](https://github.com/NoorAfifa/healthcare-claims-sla-prediction)**  
+   Excel · SQL (MySQL) · Python (Logistic Regression) · Power BI
+
+### Core Capabilities
+`Data Cleaning & Reconciliation` · `EDA & Trend Analysis` · `30-Day SLA & Backlog Triage` · `Root-Cause & Pareto` · `SQL CTEs & Window Functions` · `Power Query & PivotTables` · `Power BI` · `Python (Pandas)`
